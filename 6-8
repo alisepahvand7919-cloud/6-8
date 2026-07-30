@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+float min(float a[], int n) {
+    float m = a[0];
+    for (int i = 1; i < n; i++) {
+        if (a[i] < m) m = a[i];
+    }
+    return m;
+}
+
+int main() {
+    float arr[] = {5.4, 2.1, 9.8, 1.2, 4.3};
+    cout << "Minimum: " << min(arr, 5) << endl;
+    return 0;
+}
